@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "preview-lab": {
+      "type": "http",
+      "url": "https://getpreviewlab.com/mcp",
+      "headers": {
+        "Authorization": "Bearer ${user_config.api_key}"
+      }
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "preview-lab",
+  "owner": {
+    "name": "Brian R",
+    "url": "https://github.com/TestDataGuy"
+  },
+  "description": "Preview Lab for Claude Code.",
+  "plugins": [
+    {
+      "name": "preview-lab",
+      "source": "./",
+      "description": "Design link preview cards (the picture people see when a link is texted, posted or emailed), publish them as short links, and make two-act links for friends.",
+      "category": "productivity"
+    }
+  ]
+}
