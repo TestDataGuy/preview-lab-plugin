@@ -19,11 +19,11 @@ Publishing tracked links, motion, uploads, link changes and stats need a Preview
 | Harness | Install | Your key |
 |---|---|---|
 | Claude Code | `claude plugin install preview-lab --marketplace TestDataGuy/preview-lab-plugin` | Asked once (optional), kept in your keychain. Leave it empty for the keyless tools. |
-| Codex | `codex plugin marketplace add TestDataGuy/preview-lab-plugin`, then `codex plugin add preview-lab@preview-lab` | `codex mcp add preview-lab --url https://getpreviewlab.com/mcp --bearer-token-env-var PREVIEW_LAB_KEY` (replaces the plugin's keyless server), then set `PREVIEW_LAB_KEY` |
+| Codex | `codex plugin marketplace add TestDataGuy/preview-lab-plugin`, then `codex plugin add preview-lab@preview-lab` | `codex mcp add preview-lab --url https://getpreviewlab.com/mcp --bearer-token-env-var YOUR_ENV_VAR` (replaces the plugin's keyless server), with your key in that variable |
 | GitHub Copilot CLI | `copilot plugin install TestDataGuy/preview-lab-plugin` | `copilot mcp add --transport http --header "Authorization: Bearer KEY" preview-lab https://getpreviewlab.com/mcp` |
 | VS Code | Open `vscode://chat-plugin/install?source=TestDataGuy%2Fpreview-lab-plugin&plugin=preview-lab` | Add `"headers": { "Authorization": "Bearer ${input:pl-key}" }` to the server in `mcp.json` |
-| Cursor | Settings → Plugins → add from `https://github.com/TestDataGuy/preview-lab-plugin` | Add `"headers": { "Authorization": "Bearer ${env:PREVIEW_LAB_KEY}" }` in `~/.cursor/mcp.json` |
-| Gemini CLI | `gemini extensions install https://github.com/TestDataGuy/preview-lab-plugin` | Add `"headers": { "Authorization": "Bearer $PREVIEW_LAB_KEY" }` to the server in the extension settings |
+| Cursor | Settings → Plugins → add from `https://github.com/TestDataGuy/preview-lab-plugin` | Add `"headers": { "Authorization": "Bearer YOUR_KEY" }` in `~/.cursor/mcp.json` |
+| Gemini CLI | `gemini extensions install https://github.com/TestDataGuy/preview-lab-plugin` | Add `"headers": { "Authorization": "Bearer YOUR_KEY" }` to the server in the extension settings |
 | Antigravity CLI | `agy plugin install https://github.com/TestDataGuy/preview-lab-plugin` | As for Gemini CLI |
 
 ### Just the server

@@ -1,8 +1,8 @@
 {
   "name": "preview-lab",
   "owner": {
-    "name": "Brian R",
-    "url": "https://github.com/TestDataGuy"
+    "name": "Preview Lab",
+    "url": "https://getpreviewlab.com"
   },
   "description": "Preview Lab for Claude Code.",
   "plugins": [
