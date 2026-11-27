@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "preview-lab",
-  "version": "0.5.0",
+  "version": "0.5.1",
   "description": "Design link preview cards (the picture people see when a link is texted, posted or emailed), publish them as short links, and make two-act links for friends.",
   "author": {
     "name": "Brian R",

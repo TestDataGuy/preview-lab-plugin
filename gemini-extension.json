@@ -1,6 +1,6 @@
 {
   "name": "preview-lab",
-  "version": "0.5.0",
+  "version": "0.5.1",
   "description": "Design link preview cards (the picture people see when a link is texted, posted or emailed), publish them as short links, and make two-act links for friends.",
   "mcpServers": {
     "preview-lab": {
