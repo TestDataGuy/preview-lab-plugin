@@ -3,7 +3,7 @@
   "name": "com.getpreviewlab/preview-lab",
   "title": "Preview Lab",
   "description": "Design link preview cards, publish short links and see who taps.",
-  "version": "0.5.2",
+  "version": "0.5.3",
   "websiteUrl": "https://getpreviewlab.com",
   "repository": {
     "url": "https://github.com/TestDataGuy/preview-lab-plugin",

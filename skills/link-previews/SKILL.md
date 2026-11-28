@@ -7,6 +7,8 @@ description: Design, publish and manage branded link previews with Preview Lab (
 
 Preview Lab draws the card, hosts the short link, sends taps straight to the destination (no page to click through; an offer code shows for 1 second on the way) and counts them. `try_looks`, `preview_card` and `study_brand` work for anyone; on their preview links a tap opens a page that names the destination with a Continue button; it goes on by itself only when the server checks destinations with Google Web Risk, and nothing is counted. Publishing, motion, uploads and link changes need the owner's key.
 
+`show_link` (no key) draws any Preview Lab link (`/l/`, `/p/` or `/s/`) as the card a phone shows when it's texted: the picture, the title and the site. Chat apps with MCP Apps (ChatGPT, claude.ai) draw it as a card; others get the text and the picture. A tap opens the link itself, so a tracked link still counts the tap and goes to its current destination. Showing the card counts nothing.
+
 ## Design it yourself: HTML cards
 
 Write the card as HTML/CSS at 1200×630 and Preview Lab draws it, hosts the link and counts taps.
