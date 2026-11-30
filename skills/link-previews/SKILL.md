@@ -73,7 +73,7 @@ Someone without an agent? Send them to `https://getpreviewlab.com/looks?t=<their
 
 ## Art library: real art with no photo of your own
 
-`list_art` (no key) lists 160 original, text-free pieces: backgrounds (1200×630, art on the right, a calm left half for the words), photo-style scenes, transparent objects, heroes, textures, icons and loops. Each has an id, a URL and a note on its mood.
+`list_art` (no key) lists 160 original, text-free pieces: backgrounds (1200×630, subject to one side), photo-style scenes, transparent objects, heroes, textures, icons and loops. Each has an id, a URL, a medium (photo, print, scan, 3d), a glossy flag for chrome/glass/glowing CGI, and a note on its mood.
 
 - No key: `preview_card` with `art: "set-01/background-07"` draws the card over that piece in a layout that suits it (backgrounds → `hero`, objects → `cutout`). `try_looks` with `art` shows the card in every layout that suits the piece. Set `design.template` to choose one yourself.
 - With the key: `create_card` takes the piece's `url` in `design.photo`.
@@ -82,7 +82,7 @@ Someone without an agent? Send them to `https://getpreviewlab.com/looks?t=<their
 
 ## Photos and logos
 
-- `upload_media` with a public `url` or `base64`. A PNG, JPEG or WebP becomes `design.photo` (drawn under the card's colours; `photoDim` 0–0.9 sets how much). A GIF or MP4 becomes `motion.background`.
+- `upload_media` with `base64` or `svg` (no key needed for PNG, JPEG, WebP and SVG; 8 MB; kept 30 days as a draft unless a keyed link uses it), or with the key a public `url`. It returns `{ id, url }`: the `url` works as `<img src>` in an HTML card, and the `id` as `design.photo` (drawn under the card's colours; `photoDim` 0–0.9 sets how much). With the key, a GIF or MP4 becomes `motion.background`.
 - Limits: 8 MB, at least 200 px a side, GIF/MP4 up to 15 s.
 - A logo is `design.logoUrl` (we shrink it) or a small `design.logo` data URL. No SVG.
 

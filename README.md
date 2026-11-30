@@ -59,9 +59,12 @@ On claude.ai: Customize → Connectors → Add custom connector, URL `https://ge
 
 ## Try it
 
-- "Make a two-act link that lets the group chat vote on dinner."
-- "Show me four looks for a 30% off card for Kinetic, then publish the one I pick." (Kinetic is a sample brand.)
+- "Make a link card for Forkful's supper club on Friday at 7, for texts and email." (Forkful and Kinetic are sample brands.)
+- "Show me four looks for a 30% off card for Kinetic."
 - "Pick a piece from the Preview Lab art library and make a spring lookbook card over it."
+- "Make a two-act link that lets the group chat vote on dinner."
+
+Without a key, your agent hands back a link that shows the card in any chat. Those links aren't counted. Counted links come from signing in at getpreviewlab.com.
 
 ## What's in this repository
 
