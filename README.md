@@ -10,15 +10,15 @@ This repository is the Preview Lab plugin. It works in Claude Code, Codex, GitHu
 
 ## What works without a key
 
-With no key you get the drawing tools: `preview_card`, `try_looks`, `card_variants`, `list_art` (160 original, text-free backgrounds, scenes and objects), `promo_options`, `list_promos`, `study_brand`, `html_card_guide` and the two-act tools (`make_surprise`, `list_stages`, `receipt`, `reply_to`). Their preview links show the card and count nothing.
+With no key you get the drawing tools: `preview_card`, `try_looks`, `card_variants`, `list_art` (184 original, text-free backgrounds, scenes and objects), `upload_media` (your own images), `show_link` (any Preview Lab link drawn as its card), `promo_options`, `list_promos`, `study_brand`, `html_card_guide` and the two-act tools (`make_surprise`, `list_stages`, `show_surprise`, `play_surprise`, `receipt`, `reply_to`). Cards can be 1200×630, or portrait (1080×1350) and tall (1080×1920) for apps that keep a picture's shape. Their preview links show the card and count nothing.
 
-Publishing tracked links, motion, uploads, link changes and stats need a Preview Lab key. Accounts aren't open to the public yet, so for now everyone gets the keyless tools; the key field stays empty. When accounts open, keys will come from [getpreviewlab.com/app/keys](https://getpreviewlab.com/app/keys).
+Publishing tracked links, motion, uploads, link changes and stats need a Preview Lab key. Accounts aren't open to the public yet, so for now everyone gets the keyless tools, and the plugin asks for no key. When accounts open, keys will come from [getpreviewlab.com/app/keys](https://getpreviewlab.com/app/keys).
 
 ## Install
 
 | Harness | Install | Your key |
 |---|---|---|
-| Claude Code | `claude plugin install preview-lab --marketplace TestDataGuy/preview-lab-plugin` | Asked once (optional), kept in your keychain. Leave it empty for the keyless tools. |
+| Claude Code | `claude plugin install preview-lab --marketplace TestDataGuy/preview-lab-plugin` | `claude mcp add --transport http preview-lab https://getpreviewlab.com/mcp --header "Authorization: Bearer KEY"` (replaces the plugin's keyless server) |
 | Codex | `codex plugin marketplace add TestDataGuy/preview-lab-plugin`, then `codex plugin add preview-lab@preview-lab` | `codex mcp add preview-lab --url https://getpreviewlab.com/mcp --bearer-token-env-var YOUR_ENV_VAR` (replaces the plugin's keyless server), with your key in that variable |
 | GitHub Copilot CLI | `copilot plugin install TestDataGuy/preview-lab-plugin` | `copilot mcp add --transport http --header "Authorization: Bearer KEY" preview-lab https://getpreviewlab.com/mcp` |
 | VS Code | Open `vscode://chat-plugin/install?source=TestDataGuy%2Fpreview-lab-plugin&plugin=preview-lab` | Add `"headers": { "Authorization": "Bearer ${input:pl-key}" }` to the server in `mcp.json` |

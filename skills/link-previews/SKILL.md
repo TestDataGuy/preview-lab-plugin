@@ -1,6 +1,6 @@
 ---
 name: link-previews
-description: Design, publish and manage branded link previews with Preview Lab (the card that shows when a link is texted in iMessage, WhatsApp, Slack, Discord, Telegram or X). Use to make a custom card (colours, layout, badge, logo, photo, or a piece from the art library), add motion (MP4 for iMessage, GIF for Discord), change or pause a link that was already sent, find links, or check what each app will show. The user wants a promo or message card for their own (fictional or approved) brand, wants to change, pause, animate or check a published link, or asks what a link looks like in a given app. Needs the owner's API key (PREVIEW_LAB_KEY). For jokes and surprises for friends, use make-surprise instead.
+description: Design, publish and manage branded link previews with Preview Lab (the card that shows when a link is texted in iMessage, WhatsApp, Slack, Discord, Telegram or X). Use to make a custom card (colours, layout, badge, logo, photo, or a piece from the art library), add motion (MP4 for iMessage, GIF for Discord), change or pause a link that was already sent, find links, or check what each app will show. The user wants a promo or message card for their own (fictional or approved) brand, wants to change, pause, animate or check a published link, or asks what a link looks like in a given app. Drafts need no key; publishing and changing links need a Preview Lab key. For jokes and surprises for friends, use make-surprise instead.
 ---
 
 # Link previews with full control
@@ -73,7 +73,7 @@ Someone without an agent? Send them to `https://getpreviewlab.com/looks?t=<their
 
 ## Art library: real art with no photo of your own
 
-`list_art` (no key) lists 160 original, text-free pieces: backgrounds (1200×630, subject to one side), photo-style scenes, transparent objects, heroes, textures, icons and loops. Each has an id, a URL, a medium (photo, print, scan, 3d), a glossy flag for chrome/glass/glowing CGI, and a note on its mood.
+`list_art` (no key) lists 184 original, text-free pieces: backgrounds (1200×630, subject to one side), photo-style scenes, transparent objects, heroes, textures, icons and loops. Each has an id, a URL, a medium (photo, print, scan, 3d), a glossy flag for chrome/glass/glowing CGI, and a note on its mood.
 
 - No key: `preview_card` with `art: "set-01/background-07"` draws the card over that piece in a layout that suits it (backgrounds → `hero`, objects → `cutout`). `try_looks` with `art` shows the card in every layout that suits the piece. Set `design.template` to choose one yourself.
 - With the key: `create_card` takes the piece's `url` in `design.photo`.

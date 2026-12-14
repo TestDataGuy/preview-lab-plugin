@@ -1,6 +1,6 @@
 {
   "name": "preview-lab",
-  "version": "0.5.4",
+  "version": "0.5.5",
   "description": "Design link preview cards (the picture people see when a link is texted, posted or emailed), publish them as short links, and make two-act links for friends. Skills plus the Preview Lab MCP server.",
   "author": {
     "name": "Preview Lab",
@@ -19,15 +19,5 @@
   ],
   "icon": ".claude-plugin/icon.png",
   "privacyPolicyUrl": "https://getpreviewlab.com/privacy",
-  "termsOfServiceUrl": "https://getpreviewlab.com/terms",
-  "userConfig": {
-    "api_key": {
-      "type": "string",
-      "title": "Preview Lab API key (optional)",
-      "description": "Optional. Leave empty: the keyless tools (drafts, looks, art, promo ideas, two-act links) need no key. Publishing tracked links needs a Preview Lab key; accounts aren't open to the public yet.",
-      "sensitive": true,
-      "required": false,
-      "default": ""
-    }
-  }
+  "termsOfServiceUrl": "https://getpreviewlab.com/terms"
 }
